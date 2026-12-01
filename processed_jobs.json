@@ -1,23 +1,5 @@
 [
   {
-    "id": "staff admin-broth master",
-    "title": "Staff Admin",
-    "company": "BROTH MASTER",
-    "firstSeen": "2026-08-28T14:43:39.003Z",
-    "lastSeen": "2026-10-22T00:20:20.666Z",
-    "seenCount": 446,
-    "lastNotified": "2026-08-28T14:43:39.003Z"
-  },
-  {
-    "id": "tenaga pengajar it-digikidz medan - erwin",
-    "title": "Tenaga Pengajar IT",
-    "company": "Digikidz Medan - Erwin",
-    "firstSeen": "2026-08-28T14:43:56.669Z",
-    "lastSeen": "2026-11-21T10:27:41.887Z",
-    "seenCount": 320,
-    "lastNotified": "2026-08-28T14:43:56.669Z"
-  },
-  {
     "id": "staf gudang-gudang jaknot medan",
     "title": "Staf Gudang",
     "company": "Gudang Jaknot Medan",
@@ -571,8 +553,8 @@
     "title": "Staff Sales & Marketing",
     "company": "PT Harta Ban Indonesia",
     "firstSeen": "2026-08-31T09:04:31.618Z",
-    "lastSeen": "2026-11-30T20:39:07.195Z",
-    "seenCount": 523,
+    "lastSeen": "2026-12-01T10:18:10.667Z",
+    "seenCount": 525,
     "lastNotified": "2026-08-31T09:04:31.618Z"
   },
   {
@@ -742,8 +724,8 @@
     "title": "Pegawai Toko",
     "company": "New Star Stationary",
     "firstSeen": "2026-09-01T17:03:55.516Z",
-    "lastSeen": "2026-11-30T20:39:07.194Z",
-    "seenCount": 554,
+    "lastSeen": "2026-12-01T10:19:36.250Z",
+    "seenCount": 557,
     "lastNotified": "2026-09-01T17:03:55.516Z"
   },
   {
@@ -760,8 +742,8 @@
     "title": "sales marketing",
     "company": "PT PINGAN STRUKTUR BAJA",
     "firstSeen": "2026-09-01T17:04:13.453Z",
-    "lastSeen": "2026-11-30T20:38:52.253Z",
-    "seenCount": 258,
+    "lastSeen": "2026-12-01T10:17:55.322Z",
+    "seenCount": 259,
     "lastNotified": "2026-09-01T17:04:13.453Z"
   },
   {
@@ -904,8 +886,8 @@
     "title": "Guru TIK",
     "company": "SMAS Islam Plus Adzkia Medan",
     "firstSeen": "2026-09-02T07:27:06.157Z",
-    "lastSeen": "2026-11-30T20:39:22.209Z",
-    "seenCount": 181,
+    "lastSeen": "2026-12-01T10:18:26.370Z",
+    "seenCount": 182,
     "lastNotified": "2026-09-02T07:27:06.157Z"
   },
   {
@@ -1246,8 +1228,8 @@
     "title": "Sales New Open Outlet",
     "company": "PT. Mianlan Bing Ning",
     "firstSeen": "2026-09-02T19:35:40.591Z",
-    "lastSeen": "2026-11-25T01:14:23.809Z",
-    "seenCount": 84,
+    "lastSeen": "2026-12-01T10:19:36.250Z",
+    "seenCount": 85,
     "lastNotified": "2026-09-02T19:35:40.591Z"
   },
   {
@@ -1354,8 +1336,8 @@
     "title": "Tenaga Pengajar IT",
     "company": "DIGIKIDZ",
     "firstSeen": "2026-09-03T12:22:18.373Z",
-    "lastSeen": "2026-11-30T20:39:22.209Z",
-    "seenCount": 304,
+    "lastSeen": "2026-12-01T10:18:26.370Z",
+    "seenCount": 306,
     "lastNotified": "2026-09-03T12:22:18.373Z"
   },
   {
@@ -2137,8 +2119,8 @@
     "title": "Security",
     "company": "HILLpark SIBOLANGIT",
     "firstSeen": "2026-09-05T15:44:31.084Z",
-    "lastSeen": "2026-11-30T20:40:30.824Z",
-    "seenCount": 38,
+    "lastSeen": "2026-12-01T10:19:36.250Z",
+    "seenCount": 39,
     "lastNotified": "2026-09-05T15:44:31.084Z"
   },
   {
@@ -2713,8 +2695,8 @@
     "title": "Generate New Sales Accounts",
     "company": "PT. HRS INTEGRATED SOLUTIONS",
     "firstSeen": "2026-09-08T12:24:26.557Z",
-    "lastSeen": "2026-11-30T20:39:22.209Z",
-    "seenCount": 151,
+    "lastSeen": "2026-12-01T10:18:26.370Z",
+    "seenCount": 152,
     "lastNotified": "2026-09-08T12:24:26.557Z"
   },
   {
@@ -2911,8 +2893,8 @@
     "title": "Frontliner",
     "company": "Nakamura Holistic Therapy",
     "firstSeen": "2026-09-08T19:41:47.815Z",
-    "lastSeen": "2026-11-30T20:40:30.824Z",
-    "seenCount": 4,
+    "lastSeen": "2026-12-01T10:19:36.250Z",
+    "seenCount": 5,
     "lastNotified": "2026-09-08T19:41:47.815Z"
   },
   {
@@ -3037,8 +3019,8 @@
     "title": "Staff Gudang",
     "company": "PT. Sama Berkat Indonesia",
     "firstSeen": "2026-09-09T12:35:03.382Z",
-    "lastSeen": "2026-11-30T20:39:07.194Z",
-    "seenCount": 268,
+    "lastSeen": "2026-12-01T10:18:10.667Z",
+    "seenCount": 269,
     "lastNotified": "2026-09-09T12:35:03.382Z"
   },
   {
@@ -3343,8 +3325,8 @@
     "title": "Guru Pendamping Khusus",
     "company": "Sekolah Chandra Kumala",
     "firstSeen": "2026-09-10T07:38:08.009Z",
-    "lastSeen": "2026-11-30T20:38:37.379Z",
-    "seenCount": 479,
+    "lastSeen": "2026-12-01T10:17:33.419Z",
+    "seenCount": 480,
     "lastNotified": "2026-09-10T07:38:08.009Z"
   },
   {
@@ -3982,8 +3964,8 @@
     "title": "Account Officer/Recovery Officer",
     "company": "PT. Noesantara Corporation",
     "firstSeen": "2026-09-11T19:23:36.239Z",
-    "lastSeen": "2026-11-30T20:39:07.195Z",
-    "seenCount": 179,
+    "lastSeen": "2026-12-01T10:18:10.667Z",
+    "seenCount": 181,
     "lastNotified": "2026-09-11T19:23:36.239Z"
   },
   {
@@ -4189,8 +4171,8 @@
     "title": "Facebook",
     "company": "LokerMedan",
     "firstSeen": "2026-09-12T15:58:26.095Z",
-    "lastSeen": "2026-11-30T20:40:41.176Z",
-    "seenCount": 207,
+    "lastSeen": "2026-12-01T10:19:47.111Z",
+    "seenCount": 208,
     "lastNotified": "2026-09-12T15:58:26.095Z"
   },
   {
@@ -4198,8 +4180,8 @@
     "title": "Twitter",
     "company": "LokerMedan",
     "firstSeen": "2026-09-12T15:58:26.095Z",
-    "lastSeen": "2026-11-30T20:40:41.176Z",
-    "seenCount": 207,
+    "lastSeen": "2026-12-01T10:19:47.111Z",
+    "seenCount": 208,
     "lastNotified": "2026-09-12T15:58:26.095Z"
   },
   {
@@ -4378,8 +4360,8 @@
     "title": "Digital Marketing Supervisor",
     "company": "PT Global Edervin Berkarya",
     "firstSeen": "2026-09-14T08:17:33.645Z",
-    "lastSeen": "2026-11-30T20:39:07.194Z",
-    "seenCount": 675,
+    "lastSeen": "2026-12-01T10:18:10.667Z",
+    "seenCount": 678,
     "lastNotified": "2026-09-14T08:17:33.645Z"
   },
   {
@@ -4387,8 +4369,8 @@
     "title": "Sales Canvassing",
     "company": "PT. Logikreasi Utama",
     "firstSeen": "2026-09-14T08:18:23.876Z",
-    "lastSeen": "2026-10-12T21:29:16.902Z",
-    "seenCount": 76,
+    "lastSeen": "2026-12-01T10:19:20.283Z",
+    "seenCount": 78,
     "lastNotified": "2026-09-14T08:18:23.876Z"
   },
   {
@@ -4801,8 +4783,8 @@
     "title": "English Teacher",
     "company": "I CAN READ Indonesia",
     "firstSeen": "2026-09-16T08:04:05.152Z",
-    "lastSeen": "2026-11-30T20:38:37.379Z",
-    "seenCount": 322,
+    "lastSeen": "2026-12-01T10:17:33.419Z",
+    "seenCount": 323,
     "lastNotified": "2026-09-16T08:04:05.152Z"
   },
   {
@@ -4828,8 +4810,8 @@
     "title": "Business Development Executive (Internet Business)",
     "company": "PT. MEDIA ANTAR NUSA",
     "firstSeen": "2026-09-16T08:04:58.148Z",
-    "lastSeen": "2026-11-30T20:39:22.209Z",
-    "seenCount": 156,
+    "lastSeen": "2026-12-01T10:18:26.370Z",
+    "seenCount": 157,
     "lastNotified": "2026-09-16T08:04:58.148Z"
   },
   {
@@ -4918,8 +4900,8 @@
     "title": "Supervisor",
     "company": "CV. Al-Baasith",
     "firstSeen": "2026-09-16T17:24:36.843Z",
-    "lastSeen": "2026-11-30T20:39:48.843Z",
-    "seenCount": 219,
+    "lastSeen": "2026-12-01T10:18:53.769Z",
+    "seenCount": 220,
     "lastNotified": "2026-09-16T17:24:36.843Z"
   },
   {
@@ -5260,8 +5242,8 @@
     "title": "MARKETING FUNDING BERBANKAN",
     "company": "PT Trisa Mandiri Sejahtera",
     "firstSeen": "2026-09-18T07:45:06.278Z",
-    "lastSeen": "2026-11-30T20:38:52.254Z",
-    "seenCount": 172,
+    "lastSeen": "2026-12-01T10:17:55.322Z",
+    "seenCount": 173,
     "lastNotified": "2026-09-18T07:45:06.278Z"
   },
   {
@@ -5557,8 +5539,8 @@
     "title": "Operational Crew Wahana (HILLpark Sibolangit)",
     "company": "PT. Fantasi Utama Nusantara | Hillpark",
     "firstSeen": "2026-09-18T19:21:06.508Z",
-    "lastSeen": "2026-11-30T20:40:30.824Z",
-    "seenCount": 49,
+    "lastSeen": "2026-12-01T10:19:36.250Z",
+    "seenCount": 50,
     "lastNotified": "2026-09-18T19:21:06.508Z"
   },
   {
@@ -5593,8 +5575,8 @@
     "title": "Inspektor Quality Control",
     "company": "PT Hokinda Citralestari",
     "firstSeen": "2026-09-18T19:21:06.509Z",
-    "lastSeen": "2026-11-30T20:40:30.824Z",
-    "seenCount": 44,
+    "lastSeen": "2026-12-01T10:19:36.250Z",
+    "seenCount": 45,
     "lastNotified": "2026-09-18T19:21:06.509Z"
   },
   {
@@ -5611,8 +5593,8 @@
     "title": "Digital Marketing",
     "company": "ALTR Creative Technology",
     "firstSeen": "2026-09-19T07:38:58.831Z",
-    "lastSeen": "2026-11-30T20:38:52.254Z",
-    "seenCount": 357,
+    "lastSeen": "2026-12-01T10:17:55.322Z",
+    "seenCount": 359,
     "lastNotified": "2026-09-19T07:38:58.831Z"
   },
   {
@@ -5638,8 +5620,8 @@
     "title": "Spesialis Technical Support/Teknisi",
     "company": "Nextcam eksindo semesta",
     "firstSeen": "2026-09-19T07:40:05.209Z",
-    "lastSeen": "2026-11-30T20:39:22.209Z",
-    "seenCount": 218,
+    "lastSeen": "2026-12-01T10:18:26.370Z",
+    "seenCount": 220,
     "lastNotified": "2026-09-19T07:40:05.209Z"
   },
   {
@@ -5863,8 +5845,8 @@
     "title": "English Teacher (Part-Time)",
     "company": "Thousands Good",
     "firstSeen": "2026-09-19T16:11:58.125Z",
-    "lastSeen": "2026-11-30T20:40:30.824Z",
-    "seenCount": 53,
+    "lastSeen": "2026-12-01T10:19:36.250Z",
+    "seenCount": 54,
     "lastNotified": "2026-09-19T16:11:58.125Z"
   },
   {
@@ -5890,8 +5872,8 @@
     "title": "Supervisor Outlet",
     "company": "Lao Di Fang",
     "firstSeen": "2026-09-19T19:06:24.708Z",
-    "lastSeen": "2026-10-14T08:12:58.408Z",
-    "seenCount": 10,
+    "lastSeen": "2026-12-01T10:19:20.283Z",
+    "seenCount": 11,
     "lastNotified": "2026-09-19T19:06:24.708Z"
   },
   {
@@ -5899,8 +5881,8 @@
     "title": "Warehouse Supervisor",
     "company": "PT CITRA HANNOCHS NIAGANTARA",
     "firstSeen": "2026-09-19T19:06:43.574Z",
-    "lastSeen": "2026-11-29T11:15:52.021Z",
-    "seenCount": 35,
+    "lastSeen": "2026-12-01T10:19:36.250Z",
+    "seenCount": 36,
     "lastNotified": "2026-09-19T19:06:43.574Z"
   },
   {
@@ -6016,8 +5998,8 @@
     "title": "sales",
     "company": "PT. CENDANA PUTERA LESTARI",
     "firstSeen": "2026-09-20T19:12:52.050Z",
-    "lastSeen": "2026-11-30T20:39:48.842Z",
-    "seenCount": 242,
+    "lastSeen": "2026-12-01T10:18:53.769Z",
+    "seenCount": 243,
     "lastNotified": "2026-09-20T19:12:52.050Z"
   },
   {
@@ -6160,8 +6142,8 @@
     "title": "Social Media Content Specialist",
     "company": "TRUNITY AGENCY - Hanisa K***",
     "firstSeen": "2026-09-21T18:23:15.777Z",
-    "lastSeen": "2026-11-30T20:38:23.598Z",
-    "seenCount": 166,
+    "lastSeen": "2026-12-01T10:17:18.874Z",
+    "seenCount": 167,
     "lastNotified": "2026-09-21T18:23:15.777Z"
   },
   {
@@ -6214,8 +6196,8 @@
     "title": "COOK STAFF",
     "company": "Lao Di Fang",
     "firstSeen": "2026-09-21T18:25:27.787Z",
-    "lastSeen": "2026-11-30T20:40:15.908Z",
-    "seenCount": 6,
+    "lastSeen": "2026-12-01T10:19:20.283Z",
+    "seenCount": 7,
     "lastNotified": "2026-09-21T18:25:27.787Z"
   },
   {
@@ -6484,8 +6466,8 @@
     "title": "Beauty Advisor (Under Price - Medan)",
     "company": "Saniye Cosmetics",
     "firstSeen": "2026-09-22T23:57:07.516Z",
-    "lastSeen": "2026-11-30T20:40:15.909Z",
-    "seenCount": 8,
+    "lastSeen": "2026-12-01T10:19:20.283Z",
+    "seenCount": 9,
     "lastNotified": "2026-09-22T23:57:07.516Z"
   },
   {
@@ -6538,8 +6520,8 @@
     "title": "Tim Packing Sales",
     "company": "Gudang Jaknot Medan",
     "firstSeen": "2026-09-23T08:07:06.793Z",
-    "lastSeen": "2026-11-30T20:39:22.209Z",
-    "seenCount": 75,
+    "lastSeen": "2026-12-01T10:18:26.370Z",
+    "seenCount": 76,
     "lastNotified": "2026-09-23T08:07:06.793Z"
   },
   {
@@ -7501,8 +7483,8 @@
     "title": "Helper Gudang",
     "company": "PT. Grahaa Makmur Korporindo (G-Power Indonesia)",
     "firstSeen": "2026-09-27T00:04:53.815Z",
-    "lastSeen": "2026-11-16T22:41:11.314Z",
-    "seenCount": 16,
+    "lastSeen": "2026-12-01T10:19:36.250Z",
+    "seenCount": 18,
     "lastNotified": "2026-09-27T00:04:53.815Z"
   },
   {
@@ -7996,8 +7978,8 @@
     "title": "SALES GENERALIS BANK MANDIRI PENEMPATAN MEDAN",
     "company": "PT Puriasri Bhaktikarya",
     "firstSeen": "2026-09-30T00:53:03.194Z",
-    "lastSeen": "2026-11-30T20:38:52.254Z",
-    "seenCount": 164,
+    "lastSeen": "2026-12-01T10:17:55.322Z",
+    "seenCount": 165,
     "lastNotified": "2026-09-30T00:53:03.194Z"
   },
   {
@@ -8059,8 +8041,8 @@
     "title": "IT Audit Staff",
     "company": "Rantau",
     "firstSeen": "2026-10-26T08:20:14.065Z",
-    "lastSeen": "2026-11-30T20:42:41.855Z",
-    "seenCount": 184,
+    "lastSeen": "2026-12-01T10:21:46.493Z",
+    "seenCount": 186,
     "lastNotified": "2026-10-26T08:20:14.065Z"
   },
   {
@@ -8257,8 +8239,8 @@
     "title": "Radio Network Optimization (RNO)",
     "company": "Nusa",
     "firstSeen": "2026-10-27T01:03:58.620Z",
-    "lastSeen": "2026-11-30T20:42:41.855Z",
-    "seenCount": 91,
+    "lastSeen": "2026-12-01T10:21:46.493Z",
+    "seenCount": 92,
     "lastNotified": "2026-10-27T01:03:58.620Z"
   },
   {
@@ -8266,8 +8248,8 @@
     "title": "Staff Sales Project",
     "company": "Globalindo",
     "firstSeen": "2026-10-27T01:03:58.620Z",
-    "lastSeen": "2026-11-30T20:42:41.855Z",
-    "seenCount": 91,
+    "lastSeen": "2026-12-01T10:21:46.493Z",
+    "seenCount": 92,
     "lastNotified": "2026-10-27T01:03:58.620Z"
   },
   {
@@ -8275,8 +8257,8 @@
     "title": "Teknisi Jaringan",
     "company": "Deli",
     "firstSeen": "2026-10-27T01:03:58.620Z",
-    "lastSeen": "2026-11-30T20:42:41.855Z",
-    "seenCount": 91,
+    "lastSeen": "2026-12-01T10:21:46.493Z",
+    "seenCount": 92,
     "lastNotified": "2026-10-27T01:03:58.620Z"
   },
   {
@@ -8356,8 +8338,8 @@
     "title": "Content Writer/Creator",
     "company": "Indonesia",
     "firstSeen": "2026-11-02T10:21:15.976Z",
-    "lastSeen": "2026-11-30T03:06:37.923Z",
-    "seenCount": 73,
+    "lastSeen": "2026-12-01T10:21:34.371Z",
+    "seenCount": 74,
     "lastNotified": "2026-11-02T10:21:15.976Z"
   },
   {
@@ -8608,8 +8590,8 @@
     "title": "Crew Outlet",
     "company": "Sunar",
     "firstSeen": "2026-11-12T10:32:11.813Z",
-    "lastSeen": "2026-11-30T20:42:29.776Z",
-    "seenCount": 45,
+    "lastSeen": "2026-12-01T10:21:34.372Z",
+    "seenCount": 46,
     "lastNotified": "2026-11-12T10:32:11.813Z"
   },
   {
@@ -8860,8 +8842,8 @@
     "title": "Salesman",
     "company": "Medan",
     "firstSeen": "2026-11-24T13:07:37.397Z",
-    "lastSeen": "2026-11-30T20:42:29.776Z",
-    "seenCount": 15,
+    "lastSeen": "2026-12-01T10:21:34.372Z",
+    "seenCount": 16,
     "lastNotified": "2026-11-24T13:07:37.397Z"
   },
   {
@@ -8878,8 +8860,8 @@
     "title": "Driver",
     "company": "Medan",
     "firstSeen": "2026-11-25T11:57:19.419Z",
-    "lastSeen": "2026-11-30T20:42:29.776Z",
-    "seenCount": 13,
+    "lastSeen": "2026-12-01T10:21:34.372Z",
+    "seenCount": 14,
     "lastNotified": "2026-11-25T11:57:19.419Z"
   },
   {
@@ -8887,8 +8869,8 @@
     "title": "Salesman Taking Order",
     "company": "Deli",
     "firstSeen": "2026-11-25T11:57:19.419Z",
-    "lastSeen": "2026-11-30T20:42:29.776Z",
-    "seenCount": 12,
+    "lastSeen": "2026-12-01T10:21:34.372Z",
+    "seenCount": 13,
     "lastNotified": "2026-11-25T11:57:19.419Z"
   },
   {
@@ -8896,8 +8878,8 @@
     "title": "Salesman Taking Order",
     "company": "Serdang",
     "firstSeen": "2026-11-25T11:57:19.419Z",
-    "lastSeen": "2026-11-30T20:42:29.776Z",
-    "seenCount": 12,
+    "lastSeen": "2026-12-01T10:21:34.372Z",
+    "seenCount": 13,
     "lastNotified": "2026-11-25T11:57:19.419Z"
   },
   {
@@ -8905,8 +8887,8 @@
     "title": "Salesman Taking Order",
     "company": "Agro",
     "firstSeen": "2026-11-25T11:57:19.419Z",
-    "lastSeen": "2026-11-30T20:42:29.776Z",
-    "seenCount": 48,
+    "lastSeen": "2026-12-01T10:21:34.372Z",
+    "seenCount": 52,
     "lastNotified": "2026-11-25T11:57:19.419Z"
   },
   {
@@ -8914,8 +8896,8 @@
     "title": "Salesman Taking Order",
     "company": "Tapanuli",
     "firstSeen": "2026-11-25T11:57:22.179Z",
-    "lastSeen": "2026-11-30T20:42:29.776Z",
-    "seenCount": 12,
+    "lastSeen": "2026-12-01T10:21:34.372Z",
+    "seenCount": 13,
     "lastNotified": "2026-11-25T11:57:22.179Z"
   },
   {
@@ -8932,8 +8914,8 @@
     "title": "Maintenance Utility",
     "company": "Multilindo",
     "firstSeen": "2026-11-26T11:45:31.490Z",
-    "lastSeen": "2026-11-30T20:42:29.776Z",
-    "seenCount": 11,
+    "lastSeen": "2026-12-01T10:21:34.372Z",
+    "seenCount": 12,
     "lastNotified": "2026-11-26T11:45:31.490Z"
   },
   {
@@ -8941,8 +8923,8 @@
     "title": "Supervisor Elektrikal",
     "company": "Medan",
     "firstSeen": "2026-11-26T11:45:31.490Z",
-    "lastSeen": "2026-11-30T20:42:29.776Z",
-    "seenCount": 11,
+    "lastSeen": "2026-12-01T10:21:34.372Z",
+    "seenCount": 12,
     "lastNotified": "2026-11-26T11:45:31.490Z"
   },
   {
@@ -8950,8 +8932,8 @@
     "title": "Direct Sales",
     "company": "Andalan",
     "firstSeen": "2026-11-26T11:45:31.490Z",
-    "lastSeen": "2026-11-30T20:42:29.776Z",
-    "seenCount": 11,
+    "lastSeen": "2026-12-01T10:21:34.372Z",
+    "seenCount": 12,
     "lastNotified": "2026-11-26T11:45:31.490Z"
   },
   {
@@ -8959,8 +8941,8 @@
     "title": "Social Media Specialist",
     "company": "Mardingding",
     "firstSeen": "2026-11-27T11:39:01.981Z",
-    "lastSeen": "2026-11-30T20:42:29.776Z",
-    "seenCount": 9,
+    "lastSeen": "2026-12-01T10:21:34.371Z",
+    "seenCount": 10,
     "lastNotified": "2026-11-27T11:39:01.981Z"
   },
   {
@@ -8968,8 +8950,8 @@
     "title": "Social Media Community Intern",
     "company": "Indonesia",
     "firstSeen": "2026-11-27T11:39:01.981Z",
-    "lastSeen": "2026-11-30T20:42:29.776Z",
-    "seenCount": 9,
+    "lastSeen": "2026-12-01T10:21:34.372Z",
+    "seenCount": 10,
     "lastNotified": "2026-11-27T11:39:01.981Z"
   },
   {
@@ -8977,8 +8959,8 @@
     "title": "Direct Sales Representative Magang",
     "company": "Malang",
     "firstSeen": "2026-11-30T03:06:37.923Z",
-    "lastSeen": "2026-11-30T20:42:29.776Z",
-    "seenCount": 2,
+    "lastSeen": "2026-12-01T10:21:34.372Z",
+    "seenCount": 3,
     "lastNotified": "2026-11-30T03:06:37.923Z"
   },
   {
@@ -8986,8 +8968,8 @@
     "title": "SPV Finance",
     "company": "Medan",
     "firstSeen": "2026-11-30T20:42:29.776Z",
-    "lastSeen": "2026-11-30T20:42:29.776Z",
-    "seenCount": 1,
+    "lastSeen": "2026-12-01T10:21:34.372Z",
+    "seenCount": 2,
     "lastNotified": "2026-11-30T20:42:29.776Z"
   },
   {
@@ -8995,8 +8977,26 @@
     "title": "Kurir Toko",
     "company": "Mandiri",
     "firstSeen": "2026-11-30T20:42:29.776Z",
-    "lastSeen": "2026-11-30T20:42:29.776Z",
-    "seenCount": 1,
+    "lastSeen": "2026-12-01T10:21:34.372Z",
+    "seenCount": 2,
     "lastNotified": "2026-11-30T20:42:29.776Z"
+  },
+  {
+    "id": "technician internship-sitcomasia",
+    "title": "Technician Internship",
+    "company": "Sitcomasia",
+    "firstSeen": "2026-12-01T10:21:34.371Z",
+    "lastSeen": "2026-12-01T10:21:34.371Z",
+    "seenCount": 1,
+    "lastNotified": "2026-12-01T10:21:34.371Z"
+  },
+  {
+    "id": "manager logistik-multilindo",
+    "title": "Manager Logistik",
+    "company": "Multilindo",
+    "firstSeen": "2026-12-01T10:21:34.372Z",
+    "lastSeen": "2026-12-01T10:21:34.372Z",
+    "seenCount": 1,
+    "lastNotified": "2026-12-01T10:21:34.372Z"
   }
 ]
